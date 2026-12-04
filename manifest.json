@@ -1,0 +1,232 @@
+{
+  "schema_version": 1,
+  "pack_name": "Red River Squad Pack",
+  "pack_version": "1.0.0",
+  "tested_steam_build_id": "27091646",
+  "ue4ss": {
+    "version": "4.0.0",
+    "source": {
+      "type": "direct",
+      "url": "https://github.com/UE4SS-RE/RE-UE4SS/releases/download/v4.0.0/UE4SS_v4.0.0.zip"
+    },
+    "sha256": "251ad0d1381a241750e036f5918cbf2b5d7ec58ebc608cb2dd09d459d0c81e45"
+  },
+  "irr_mod_merger": {
+    "required": true,
+    "nexus_mod_id": 160,
+    "nexus_file_id": 950,
+    "version": "3.6"
+  },
+  "mods": [
+    {
+      "id": "secure-containers",
+      "name": "Secure Containers",
+      "author": "s10th24b",
+      "version": "1.1.10",
+      "enabled": true,
+      "load_order": 10,
+      "requires_merge": true,
+      "source": {
+        "type": "nexus",
+        "game_domain": "incursionredriver",
+        "mod_id": 305,
+        "file_id": 1079
+      },
+      "sha256": "41c105c9fa5bd36bc5069ece5e2e28ff2887c34a1f01d3002f028663b3ae0b99",
+      "install_rules": [
+        {
+          "from": ".",
+          "to": "paks_mods"
+        }
+      ],
+      "configs": []
+    },
+    {
+      "id": "drugs-plus",
+      "name": "Drugs Plus",
+      "author": "TnTfourU",
+      "version": "3",
+      "enabled": true,
+      "load_order": 20,
+      "requires_merge": true,
+      "source": {
+        "type": "nexus",
+        "game_domain": "incursionredriver",
+        "mod_id": 313,
+        "file_id": 769
+      },
+      "sha256": "dbd158a33354f1f13100188cd36430560c44682ab7038b50205b442714f093bd",
+      "install_rules": [
+        {
+          "from": ".",
+          "to": "paks_mods"
+        }
+      ],
+      "configs": []
+    },
+    {
+      "id": "safehouse-overhaul",
+      "name": "Safehouse Overhaul",
+      "author": "s10th24b",
+      "version": "1.3.5",
+      "enabled": true,
+      "load_order": 30,
+      "requires_merge": true,
+      "source": {
+        "type": "nexus",
+        "game_domain": "incursionredriver",
+        "mod_id": 337,
+        "file_id": 1064
+      },
+      "sha256": "71a25ac967071c92b78191aedc05b45a709b808380acde086f1986b83cb5832e",
+      "install_rules": [
+        {
+          "from": ".",
+          "to": "paks_mods"
+        },
+        {
+          "from": "SafehouseOverhaul",
+          "to": "ue4ss_mods",
+          "enable_in_mods_txt": true
+        }
+      ],
+      "configs": []
+    },
+    {
+      "id": "unsafe-safes",
+      "name": "Unsafe Safes",
+      "author": "s10th24b",
+      "version": "1.2",
+      "enabled": true,
+      "load_order": 40,
+      "requires_merge": true,
+      "source": {
+        "type": "nexus",
+        "game_domain": "incursionredriver",
+        "mod_id": 372,
+        "file_id": 1063
+      },
+      "sha256": "0b6a6f5d55f4b030c403e0eb578cad1c8d75443f62d5cc81b36cb8d79f9635ba",
+      "install_rules": [
+        {
+          "from": ".",
+          "to": "paks_mods"
+        },
+        {
+          "from": "UnsafeSafes",
+          "to": "ue4ss_mods",
+          "enable_in_mods_txt": true
+        }
+      ],
+      "configs": []
+    },
+    {
+      "id": "armor-plates",
+      "name": "Armor Plates",
+      "author": "s10th24b",
+      "version": "1.1.5",
+      "enabled": true,
+      "load_order": 50,
+      "requires_merge": true,
+      "source": {
+        "type": "nexus",
+        "game_domain": "incursionredriver",
+        "mod_id": 362,
+        "file_id": 1067
+      },
+      "sha256": "f8cf5be549ea8200ba6a49c97ea3419ec43b5e2e97bd9941bcd3cac53f3f605a",
+      "install_rules": [
+        {
+          "from": ".",
+          "to": "paks_mods"
+        },
+        {
+          "from": "ArmorPlates",
+          "to": "ue4ss_mods",
+          "enable_in_mods_txt": true
+        }
+      ],
+      "configs": []
+    },
+    {
+      "id": "swap-reload",
+      "name": "Swap Reload",
+      "author": "s10th24b",
+      "version": "1.0.1",
+      "enabled": true,
+      "load_order": 60,
+      "requires_merge": false,
+      "source": {
+        "type": "nexus",
+        "game_domain": "incursionredriver",
+        "mod_id": 360,
+        "file_id": 913
+      },
+      "sha256": "6155d71c51c1be72d1184aa1a12ac6d218d129de3dd65357782a64ac5f9d6256",
+      "install_rules": [
+        {
+          "from": "SwapReload",
+          "to": "ue4ss_mods",
+          "enable_in_mods_txt": true
+        }
+      ],
+      "configs": []
+    },
+    {
+      "id": "use-from-loot",
+      "name": "Use From Loot",
+      "author": "s10th24b",
+      "version": "1.0.1",
+      "enabled": true,
+      "load_order": 70,
+      "requires_merge": false,
+      "source": {
+        "type": "nexus",
+        "game_domain": "incursionredriver",
+        "mod_id": 322,
+        "file_id": 704
+      },
+      "sha256": "bb917ef816d250adce2f5e29c57388c9f4d79f2f1cc08ace82b859d6e2b5f477",
+      "install_rules": [
+        {
+          "from": ".",
+          "to": "paks_mods"
+        },
+        {
+          "from": "UseFromLoot",
+          "to": "ue4ss_mods",
+          "enable_in_mods_txt": true
+        }
+      ],
+      "configs": []
+    },
+    {
+      "id": "hunger-and-thirst",
+      "name": "Hunger and Thirst",
+      "author": "s10th24b",
+      "version": "1.3.1",
+      "enabled": true,
+      "load_order": 80,
+      "requires_merge": true,
+      "source": {
+        "type": "nexus",
+        "game_domain": "incursionredriver",
+        "mod_id": 342,
+        "file_id": 893
+      },
+      "sha256": "97c0f7ee744dc49b85db8a3dda3b45e35ff157e84476cc1cbd9e00b79ec9807b",
+      "install_rules": [
+        {
+          "from": ".",
+          "to": "paks_mods"
+        },
+        {
+          "from": "HungerThirst",
+          "to": "ue4ss_mods",
+          "enable_in_mods_txt": true
+        }
+      ],
+      "configs": []
+    }
+  ]
+}
