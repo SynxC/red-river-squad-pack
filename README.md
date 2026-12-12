@@ -15,11 +15,12 @@ Squad Pack manifest for [Red River Sync](https://github.com/SynxC/red-river-sync
 
 | Mod | Author | Version | Nexus |
 | :--- | :--- | :--- | :--- |
-| Secure Containers | s10th24b | 1.1.10 | [#305](https://www.nexusmods.com/incursionredriver/mods/305) |
+| Secure Containers | s10th24b | 1.1.12 | [#305](https://www.nexusmods.com/incursionredriver/mods/305) |
 | Drugs Plus | TnTfourU | 3 | [#313](https://www.nexusmods.com/incursionredriver/mods/313) |
-| Safehouse Overhaul | s10th24b | 1.3.5 | [#337](https://www.nexusmods.com/incursionredriver/mods/337) |
-| Unsafe Safes | s10th24b | 1.2 | [#372](https://www.nexusmods.com/incursionredriver/mods/372) |
-| Armor Plates | s10th24b | 1.1.5 | [#362](https://www.nexusmods.com/incursionredriver/mods/362) |
-| Swap Reload | s10th24b | 1.0.1 | [#360](https://www.nexusmods.com/incursionredriver/mods/360) |
+| Safehouse Overhaul | s10th24b | 1.3.9 | [#337](https://www.nexusmods.com/incursionredriver/mods/337) |
+| Unsafe Safes | s10th24b | 1.2.6 | [#372](https://www.nexusmods.com/incursionredriver/mods/372) |
+| Armor Plates | s10th24b | 1.1.6 | [#362](https://www.nexusmods.com/incursionredriver/mods/362) |
+| Swap Reload | s10th24b | 1.0.3 | [#360](https://www.nexusmods.com/incursionredriver/mods/360) |
 | Use From Loot | s10th24b | 1.0.1 | [#322](https://www.nexusmods.com/incursionredriver/mods/322) |
-| Hunger and Thirst | s10th24b | 1.3.1 | [#342](https://www.nexusmods.com/incursionredriver/mods/342) |
+| Hunger and Thirst | s10th24b | 1.4 | [#342](https://www.nexusmods.com/incursionredriver/mods/342) |
+| Show Me The Keys | s10th24b | 1.6.9 | [#248](https://www.nexusmods.com/incursionredriver/mods/248) |

@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "pack_name": "Red River Squad Pack",
-  "pack_version": "1.0.0",
+  "pack_version": "1.1.1",
   "tested_steam_build_id": "27091646",
   "ue4ss": {
     "version": "4.0.0",
@@ -22,7 +22,7 @@
       "id": "secure-containers",
       "name": "Secure Containers",
       "author": "s10th24b",
-      "version": "1.1.10",
+      "version": "1.1.12",
       "enabled": true,
       "load_order": 10,
       "requires_merge": true,
@@ -30,16 +30,22 @@
         "type": "nexus",
         "game_domain": "incursionredriver",
         "mod_id": 305,
-        "file_id": 1079
+        "file_id": 1218
       },
-      "sha256": "41c105c9fa5bd36bc5069ece5e2e28ff2887c34a1f01d3002f028663b3ae0b99",
+      "sha256": "9e26ac74105ed449b82874bae3b477b1afe35c7ca4e884c68569c8216bfb2308",
       "install_rules": [
         {
           "from": ".",
           "to": "paks_mods"
         }
       ],
-      "configs": []
+      "configs": [],
+      "expected_files": [
+        {
+          "rel_path": "Content/Paks/~mods/pakchunk958-SecureContainer_P.pak",
+          "sha256": "05e24474ff0895c85fb0ce0246d5a518602bc54ef8abe14c8762f06052e5e6d5"
+        }
+      ]
     },
     {
       "id": "drugs-plus",
@@ -62,13 +68,19 @@
           "to": "paks_mods"
         }
       ],
-      "configs": []
+      "configs": [],
+      "expected_files": [
+        {
+          "rel_path": "Content/Paks/pakchunk64-DrugsPlus.pak",
+          "sha256": "9f856bd1591c57e24d3e982b2358a5f54bc515a811d687f03ea9a41b93e34bc1"
+        }
+      ]
     },
     {
       "id": "safehouse-overhaul",
       "name": "Safehouse Overhaul",
       "author": "s10th24b",
-      "version": "1.3.5",
+      "version": "1.3.9",
       "enabled": true,
       "load_order": 30,
       "requires_merge": true,
@@ -76,9 +88,9 @@
         "type": "nexus",
         "game_domain": "incursionredriver",
         "mod_id": 337,
-        "file_id": 1064
+        "file_id": 1210
       },
-      "sha256": "71a25ac967071c92b78191aedc05b45a709b808380acde086f1986b83cb5832e",
+      "sha256": "4bf6806f2485f6568988d3802b68d4d25a99a7f4dec81ebc80033a58db11014b",
       "install_rules": [
         {
           "from": ".",
@@ -90,13 +102,87 @@
           "enable_in_mods_txt": true
         }
       ],
-      "configs": []
+      "configs": [],
+      "expected_files": [
+        {
+          "rel_path": "Binaries/Win64/ue4ss/Mods/SafehouseOverhaul/LICENSE_s10th.txt",
+          "sha256": "99391a6da1e13f41e89d5f78704a6c1a449fbd4e6d0cd9646f36921f2a60a3bb"
+        },
+        {
+          "rel_path": "Binaries/Win64/ue4ss/Mods/SafehouseOverhaul/README.md",
+          "sha256": "6840810a3635d0a255768006ccedc76c69d9e7f58e43cc409cee9fc751e2bcde"
+        },
+        {
+          "rel_path": "Binaries/Win64/ue4ss/Mods/SafehouseOverhaul/Scripts/barter_data.lua",
+          "sha256": "0a57acbe058c7223b3846b70ba861f737c51361886e608d96eb27a03608efefb"
+        },
+        {
+          "rel_path": "Binaries/Win64/ue4ss/Mods/SafehouseOverhaul/Scripts/cabinet_data.lua",
+          "sha256": "f1e097e33a04ec128f7576b3c50dddbb7b87dce40b3ffc00db5608591fcb5bf1"
+        },
+        {
+          "rel_path": "Binaries/Win64/ue4ss/Mods/SafehouseOverhaul/Scripts/cabinet_meshes.lua",
+          "sha256": "0a17b3d20bc305e57666c68a56794ab07e8dacf4c73b0f3c618f95f9ed168d62"
+        },
+        {
+          "rel_path": "Binaries/Win64/ue4ss/Mods/SafehouseOverhaul/Scripts/config.lua",
+          "sha256": "db38349108b99edf3bce3901f1badfad43b7f04066fb3103e550e71cb2b345da"
+        },
+        {
+          "rel_path": "Binaries/Win64/ue4ss/Mods/SafehouseOverhaul/Scripts/customshop.lua",
+          "sha256": "08eeae2c75c88caff560a041491a710b33bf91bee8453c8d3af1a5cef7fbb5b2"
+        },
+        {
+          "rel_path": "Binaries/Win64/ue4ss/Mods/SafehouseOverhaul/Scripts/hideout_needs.lua",
+          "sha256": "be33f552d1a10ab08cda28d8a656453f39ad7b439b7fde2f756e217ac54704dc"
+        },
+        {
+          "rel_path": "Binaries/Win64/ue4ss/Mods/SafehouseOverhaul/Scripts/icons.lua",
+          "sha256": "0530a5ec55a78c6a6992d1fcad451c73ec974a95b85ad750ccee650f41f6ecc2"
+        },
+        {
+          "rel_path": "Binaries/Win64/ue4ss/Mods/SafehouseOverhaul/Scripts/ko_names.lua",
+          "sha256": "f7c6cb73a4fd5624fb2ae577ca0a679caa9c2e7e60f0ce8fa236e25debdd5c77"
+        },
+        {
+          "rel_path": "Binaries/Win64/ue4ss/Mods/SafehouseOverhaul/Scripts/mag_names.lua",
+          "sha256": "698f6beb2e42f2054cf7f9bc8649bdf5f49c0d441f8f1fa55da9e5acc38187cb"
+        },
+        {
+          "rel_path": "Binaries/Win64/ue4ss/Mods/SafehouseOverhaul/Scripts/main.lua",
+          "sha256": "d720825e330a9e39a35f9892d91ed2b604bbab80c6513ec6a72d652957991da0"
+        },
+        {
+          "rel_path": "Binaries/Win64/ue4ss/Mods/SafehouseOverhaul/Scripts/smuggler_data.lua",
+          "sha256": "19dad04bb7c6b8d679bc5b13f751de979f4522f7446fe15f927853a835e5cde8"
+        },
+        {
+          "rel_path": "Binaries/Win64/ue4ss/Mods/SafehouseOverhaul/Scripts/stack_data.lua",
+          "sha256": "3d19df70b7a1778cf1fc9d8040d22067e6497d24a6bf2e6f220c762e54cb25b0"
+        },
+        {
+          "rel_path": "Binaries/Win64/ue4ss/Mods/SafehouseOverhaul/Scripts/ui.lua",
+          "sha256": "4d10eb048e79c3823db514333c93005eac3ce79381204dd9df8613894881edcd"
+        },
+        {
+          "rel_path": "Binaries/Win64/ue4ss/Mods/SafehouseOverhaul/Scripts/workbench_data.lua",
+          "sha256": "eab40408c399b37e565515a2a0cee4312318ca2e2a69f1431f13671b14b8dc25"
+        },
+        {
+          "rel_path": "Binaries/Win64/ue4ss/Mods/SafehouseOverhaul/enabled.txt",
+          "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        {
+          "rel_path": "Content/Paks/~mods/pakchunk964-SafehouseOverhaul_P.pak",
+          "sha256": "99a3442bfdd10baf7e4b363afb191febdd66f0b6191717852428f5880a5139b5"
+        }
+      ]
     },
     {
       "id": "unsafe-safes",
       "name": "Unsafe Safes",
       "author": "s10th24b",
-      "version": "1.2",
+      "version": "1.2.6",
       "enabled": true,
       "load_order": 40,
       "requires_merge": true,
@@ -104,9 +190,9 @@
         "type": "nexus",
         "game_domain": "incursionredriver",
         "mod_id": 372,
-        "file_id": 1063
+        "file_id": 1225
       },
-      "sha256": "0b6a6f5d55f4b030c403e0eb578cad1c8d75443f62d5cc81b36cb8d79f9635ba",
+      "sha256": "404d6b3c5bda7f3db648ad71b3053f2db1ae538e1d4405ad9717b24587d4db7c",
       "install_rules": [
         {
           "from": ".",
@@ -118,13 +204,55 @@
           "enable_in_mods_txt": true
         }
       ],
-      "configs": []
+      "configs": [],
+      "expected_files": [
+        {
+          "rel_path": "Binaries/Win64/ue4ss/Mods/UnsafeSafes/LICENSE_s10th.txt",
+          "sha256": "99391a6da1e13f41e89d5f78704a6c1a449fbd4e6d0cd9646f36921f2a60a3bb"
+        },
+        {
+          "rel_path": "Binaries/Win64/ue4ss/Mods/UnsafeSafes/README.md",
+          "sha256": "6418d7c98c92f64edcadf99d0cb43f4c29ada882328597feeddb17b4b5070583"
+        },
+        {
+          "rel_path": "Binaries/Win64/ue4ss/Mods/UnsafeSafes/Scripts/assets.lua",
+          "sha256": "192ce8e871c8f4d27880bd2c0aa52450e15cfd7f763c4a1a0ba6fa4222ab1e15"
+        },
+        {
+          "rel_path": "Binaries/Win64/ue4ss/Mods/UnsafeSafes/Scripts/main.lua",
+          "sha256": "09415154f5f86c761410db76cbe14b3c0c05c1f922e99f896eca0d0b2519a594"
+        },
+        {
+          "rel_path": "Binaries/Win64/ue4ss/Mods/UnsafeSafes/Scripts/points.lua",
+          "sha256": "815b27a35e231cba802d5a5e4a8ad571b21b4c38bc56ae2f2999fa9ca3dad2b8"
+        },
+        {
+          "rel_path": "Binaries/Win64/ue4ss/Mods/UnsafeSafes/Scripts/points_extra.lua",
+          "sha256": "6dcc3b3b4ce3b102e02860f5a3f344b47cd8d237e1804cce1dbbddeb9e35b090"
+        },
+        {
+          "rel_path": "Binaries/Win64/ue4ss/Mods/UnsafeSafes/enabled.txt",
+          "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        {
+          "rel_path": "Binaries/Win64/ue4ss/Mods/UnsafeSafes/icons/us_hint_area.png",
+          "sha256": "457116ad314fde2240f943975e6ed09fabd084db7b38c4639e372445904f5fd8"
+        },
+        {
+          "rel_path": "Binaries/Win64/ue4ss/Mods/UnsafeSafes/icons/us_hint_badge.png",
+          "sha256": "463c9bfdf6b839d6e3aede84f80aaa550feec91b1aa77ed93fc9673181f3ba22"
+        },
+        {
+          "rel_path": "Content/Paks/~mods/pakchunk966-UnsafeSafes_P.pak",
+          "sha256": "3b6da200cef0fdcf03ea47fec7223de67b4552d613d147fe6ff56490d387efe1"
+        }
+      ]
     },
     {
       "id": "armor-plates",
       "name": "Armor Plates",
       "author": "s10th24b",
-      "version": "1.1.5",
+      "version": "1.1.6",
       "enabled": true,
       "load_order": 50,
       "requires_merge": true,
@@ -132,9 +260,9 @@
         "type": "nexus",
         "game_domain": "incursionredriver",
         "mod_id": 362,
-        "file_id": 1067
+        "file_id": 1139
       },
-      "sha256": "f8cf5be549ea8200ba6a49c97ea3419ec43b5e2e97bd9941bcd3cac53f3f605a",
+      "sha256": "99000309646bfeaee5e87818ef8a7a135faa4082a5c9e3cc625fb47c02876286",
       "install_rules": [
         {
           "from": ".",
@@ -146,13 +274,47 @@
           "enable_in_mods_txt": true
         }
       ],
-      "configs": []
+      "configs": [],
+      "expected_files": [
+        {
+          "rel_path": "Binaries/Win64/ue4ss/Mods/ArmorPlates/Scripts/carrier_data.lua",
+          "sha256": "fd88a38f9c3bbe07b2fda4e98831321a9e8d5dbb043f0ce78c352674b9887be1"
+        },
+        {
+          "rel_path": "Binaries/Win64/ue4ss/Mods/ArmorPlates/Scripts/logic.lua",
+          "sha256": "092a798814e5db5d21cc227747ba2abe934004cc1c5e32ceb4cb3887e08fe493"
+        },
+        {
+          "rel_path": "Binaries/Win64/ue4ss/Mods/ArmorPlates/Scripts/main.lua",
+          "sha256": "5ccb6e44dfada151d6b82bcead90598e0b2dff1c777427f28376d17b26f99ab0"
+        },
+        {
+          "rel_path": "Binaries/Win64/ue4ss/Mods/ArmorPlates/Scripts/plate_data.lua",
+          "sha256": "1bd1b59f510b93a5428f47e5c49951402bc1e8e78cb264e338f206809da64437"
+        },
+        {
+          "rel_path": "Binaries/Win64/ue4ss/Mods/ArmorPlates/Scripts/plates_core.lua",
+          "sha256": "e4159a068c8d9559481e7b63d6bd0f25c4ead0fe4920eca6c19c2bd0f84c2d32"
+        },
+        {
+          "rel_path": "Binaries/Win64/ue4ss/Mods/ArmorPlates/enabled.txt",
+          "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        {
+          "rel_path": "Content/Paks/~mods/ArmorPlatesInvRow_P.pak",
+          "sha256": "59bce464545e0ba16fe195ac343e107391e61a0cecc27fabe97d42ac3acaa54f"
+        },
+        {
+          "rel_path": "Content/Paks/~mods/pakchunk967-ArmorPlates_P.pak",
+          "sha256": "95b1e32c021f8818719c7a27af6f8fa04b8c827fc2d122a18ea6e219fa06825c"
+        }
+      ]
     },
     {
       "id": "swap-reload",
       "name": "Swap Reload",
       "author": "s10th24b",
-      "version": "1.0.1",
+      "version": "1.0.3",
       "enabled": true,
       "load_order": 60,
       "requires_merge": false,
@@ -160,9 +322,9 @@
         "type": "nexus",
         "game_domain": "incursionredriver",
         "mod_id": 360,
-        "file_id": 913
+        "file_id": 1151
       },
-      "sha256": "6155d71c51c1be72d1184aa1a12ac6d218d129de3dd65357782a64ac5f9d6256",
+      "sha256": "098f581c6e17a1551c132e4556730e418f09eb2329e9a171440eb9d1110f9498",
       "install_rules": [
         {
           "from": "SwapReload",
@@ -170,7 +332,25 @@
           "enable_in_mods_txt": true
         }
       ],
-      "configs": []
+      "configs": [],
+      "expected_files": [
+        {
+          "rel_path": "Binaries/Win64/ue4ss/Mods/SwapReload/LICENSE_s10th.txt",
+          "sha256": "da5381ffa13fd736ccde4186d15204b1da6b9f12c35993a0a109ff36cd1e7fe4"
+        },
+        {
+          "rel_path": "Binaries/Win64/ue4ss/Mods/SwapReload/README.md",
+          "sha256": "a2abbfdc2ea43427531f957e9f7d4a922208b4b39dd3fb6ff2a1599db2334b85"
+        },
+        {
+          "rel_path": "Binaries/Win64/ue4ss/Mods/SwapReload/Scripts/main.lua",
+          "sha256": "c218131d6bba6df5c7802fd8069780f0a307c87f1a8807a090603309f011bf92"
+        },
+        {
+          "rel_path": "Binaries/Win64/ue4ss/Mods/SwapReload/enabled.txt",
+          "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        }
+      ]
     },
     {
       "id": "use-from-loot",
@@ -198,13 +378,31 @@
           "enable_in_mods_txt": true
         }
       ],
-      "configs": []
+      "configs": [],
+      "expected_files": [
+        {
+          "rel_path": "Binaries/Win64/ue4ss/Mods/UseFromLoot/CHANGELOG.md",
+          "sha256": "ea799f634f109b2a592e15678afe369bb98205b2038377520abd2135b26f5df2"
+        },
+        {
+          "rel_path": "Binaries/Win64/ue4ss/Mods/UseFromLoot/README.md",
+          "sha256": "62c8fa8a0d142d7cb7978c31b55330510574d9596c930ba51829177975889333"
+        },
+        {
+          "rel_path": "Binaries/Win64/ue4ss/Mods/UseFromLoot/Scripts/main.lua",
+          "sha256": "438b19c7ae65b0c7fa0e43d3868ad16c90d7c7c7edcacd09bcfa6076835380ce"
+        },
+        {
+          "rel_path": "Binaries/Win64/ue4ss/Mods/UseFromLoot/enabled.txt",
+          "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        }
+      ]
     },
     {
       "id": "hunger-and-thirst",
       "name": "Hunger and Thirst",
       "author": "s10th24b",
-      "version": "1.3.1",
+      "version": "1.4",
       "enabled": true,
       "load_order": 80,
       "requires_merge": true,
@@ -212,9 +410,9 @@
         "type": "nexus",
         "game_domain": "incursionredriver",
         "mod_id": 342,
-        "file_id": 893
+        "file_id": 1171
       },
-      "sha256": "97c0f7ee744dc49b85db8a3dda3b45e35ff157e84476cc1cbd9e00b79ec9807b",
+      "sha256": "0e12f658fbe1fff270fd11b46d5f1438f893419d29412b11f1bea0cadea72cf9",
       "install_rules": [
         {
           "from": ".",
@@ -226,7 +424,54 @@
           "enable_in_mods_txt": true
         }
       ],
-      "configs": []
+      "configs": [],
+      "expected_files": [
+        {
+          "rel_path": "Binaries/Win64/ue4ss/Mods/HungerThirst/LICENSE_s10th.txt",
+          "sha256": "99391a6da1e13f41e89d5f78704a6c1a449fbd4e6d0cd9646f36921f2a60a3bb"
+        },
+        {
+          "rel_path": "Binaries/Win64/ue4ss/Mods/HungerThirst/README.md",
+          "sha256": "63e509f4c03a7c7b34e8f012090dc4d7fdc353b5a937eff8a2fd9c4bf7922fa1"
+        },
+        {
+          "rel_path": "Binaries/Win64/ue4ss/Mods/HungerThirst/Scripts/main.lua",
+          "sha256": "8e8e405b9c67f693dc20bc3eb78fab8121a2c75d1a73b1299f5ae5a703ebe71d"
+        },
+        {
+          "rel_path": "Binaries/Win64/ue4ss/Mods/HungerThirst/enabled.txt",
+          "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        {
+          "rel_path": "Content/Paks/~mods/pakchunk973-HungerThirst_P.pak",
+          "sha256": "8a36e6a59a80e90197e6ff71e82600e4b0454633488c7fd7b6626c3e363eb0ff"
+        }
+      ]
+    },
+    {
+      "id": "show-me-the-keys",
+      "name": "Show Me The Keys",
+      "author": "s10th24b",
+      "version": "1.6.9",
+      "enabled": true,
+      "load_order": 70,
+      "requires_merge": false,
+      "source": {
+        "type": "nexus",
+        "game_domain": "incursionredriver",
+        "mod_id": 248,
+        "file_id": 933
+      },
+      "sha256": "09d90339e3393cc71b17123c31200b7d0abf227f0e7569d8187265983b50a580",
+      "install_rules": [
+        {
+          "from": "ue4ss/Mods/ShowMeTheKeys",
+          "to": "ue4ss_mods",
+          "enable_in_mods_txt": true
+        }
+      ],
+      "configs": [],
+      "ue4ss_requirement": ">=3.0.0"
     }
   ]
 }
