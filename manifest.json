@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "pack_name": "Red River Squad Pack",
-  "pack_version": "1.1.1",
+  "pack_version": "1.3.1",
   "tested_steam_build_id": "27091646",
   "ue4ss": {
     "version": "4.0.0",
@@ -80,7 +80,7 @@
       "id": "safehouse-overhaul",
       "name": "Safehouse Overhaul",
       "author": "s10th24b",
-      "version": "1.3.9",
+      "version": "1.3.10",
       "enabled": true,
       "load_order": 30,
       "requires_merge": true,
@@ -88,9 +88,9 @@
         "type": "nexus",
         "game_domain": "incursionredriver",
         "mod_id": 337,
-        "file_id": 1210
+        "file_id": 1264
       },
-      "sha256": "4bf6806f2485f6568988d3802b68d4d25a99a7f4dec81ebc80033a58db11014b",
+      "sha256": "3e6901ca20f577ff9c40bd0a952c4f9667ac5f9383d462637fb37b8185243371",
       "install_rules": [
         {
           "from": ".",
@@ -110,11 +110,11 @@
         },
         {
           "rel_path": "Binaries/Win64/ue4ss/Mods/SafehouseOverhaul/README.md",
-          "sha256": "6840810a3635d0a255768006ccedc76c69d9e7f58e43cc409cee9fc751e2bcde"
+          "sha256": "ab2ab850e5b1185a77cdf4e06b6eeaed7e11c5d92ca61d5716071b38c734b135"
         },
         {
           "rel_path": "Binaries/Win64/ue4ss/Mods/SafehouseOverhaul/Scripts/barter_data.lua",
-          "sha256": "0a57acbe058c7223b3846b70ba861f737c51361886e608d96eb27a03608efefb"
+          "sha256": "851075b3486e80d06763d7d8b3738728bfc7265e5fbe606c7a4b03654dd36495"
         },
         {
           "rel_path": "Binaries/Win64/ue4ss/Mods/SafehouseOverhaul/Scripts/cabinet_data.lua",
@@ -126,7 +126,7 @@
         },
         {
           "rel_path": "Binaries/Win64/ue4ss/Mods/SafehouseOverhaul/Scripts/config.lua",
-          "sha256": "db38349108b99edf3bce3901f1badfad43b7f04066fb3103e550e71cb2b345da"
+          "sha256": "4aa134b117e7e39205916d4a4d8899336e0eae2ecaa20d8382e55285f57e6871"
         },
         {
           "rel_path": "Binaries/Win64/ue4ss/Mods/SafehouseOverhaul/Scripts/customshop.lua",
@@ -138,7 +138,7 @@
         },
         {
           "rel_path": "Binaries/Win64/ue4ss/Mods/SafehouseOverhaul/Scripts/icons.lua",
-          "sha256": "0530a5ec55a78c6a6992d1fcad451c73ec974a95b85ad750ccee650f41f6ecc2"
+          "sha256": "e2fb0d22daaa374d98ab44f798492e32be4d2a0157f3cb07cd6d38c6fe7bff32"
         },
         {
           "rel_path": "Binaries/Win64/ue4ss/Mods/SafehouseOverhaul/Scripts/ko_names.lua",
@@ -150,7 +150,7 @@
         },
         {
           "rel_path": "Binaries/Win64/ue4ss/Mods/SafehouseOverhaul/Scripts/main.lua",
-          "sha256": "d720825e330a9e39a35f9892d91ed2b604bbab80c6513ec6a72d652957991da0"
+          "sha256": "89f4702da879da3ecbbec87fbda3b5a4a9070593a3080aedc94c7a9337dcfc3b"
         },
         {
           "rel_path": "Binaries/Win64/ue4ss/Mods/SafehouseOverhaul/Scripts/smuggler_data.lua",
@@ -158,7 +158,7 @@
         },
         {
           "rel_path": "Binaries/Win64/ue4ss/Mods/SafehouseOverhaul/Scripts/stack_data.lua",
-          "sha256": "3d19df70b7a1778cf1fc9d8040d22067e6497d24a6bf2e6f220c762e54cb25b0"
+          "sha256": "cb92127b79bd88fa2900289a84bf3ddbaaa739fb13a22faed1707711a1e9b660"
         },
         {
           "rel_path": "Binaries/Win64/ue4ss/Mods/SafehouseOverhaul/Scripts/ui.lua",
@@ -166,7 +166,7 @@
         },
         {
           "rel_path": "Binaries/Win64/ue4ss/Mods/SafehouseOverhaul/Scripts/workbench_data.lua",
-          "sha256": "eab40408c399b37e565515a2a0cee4312318ca2e2a69f1431f13671b14b8dc25"
+          "sha256": "05d5cbc6c943d7f0d263e726d3a843933f4110b0629073d0b0ce8b92301c85e1"
         },
         {
           "rel_path": "Binaries/Win64/ue4ss/Mods/SafehouseOverhaul/enabled.txt",
@@ -182,7 +182,7 @@
       "id": "unsafe-safes",
       "name": "Unsafe Safes",
       "author": "s10th24b",
-      "version": "1.2.6",
+      "version": "1.2.7",
       "enabled": true,
       "load_order": 40,
       "requires_merge": true,
@@ -190,9 +190,9 @@
         "type": "nexus",
         "game_domain": "incursionredriver",
         "mod_id": 372,
-        "file_id": 1225
+        "file_id": 1265
       },
-      "sha256": "404d6b3c5bda7f3db648ad71b3053f2db1ae538e1d4405ad9717b24587d4db7c",
+      "sha256": "11fdc0b4678a666b292e17347c8f46fe29de04273d2694d5f465a48920881a14",
       "install_rules": [
         {
           "from": ".",
@@ -212,15 +212,15 @@
         },
         {
           "rel_path": "Binaries/Win64/ue4ss/Mods/UnsafeSafes/README.md",
-          "sha256": "6418d7c98c92f64edcadf99d0cb43f4c29ada882328597feeddb17b4b5070583"
+          "sha256": "eeaf5676b87561ccfb92937d2cb8b2bb3c00b8df5089a03de6eb850ac6509b50"
         },
         {
           "rel_path": "Binaries/Win64/ue4ss/Mods/UnsafeSafes/Scripts/assets.lua",
-          "sha256": "192ce8e871c8f4d27880bd2c0aa52450e15cfd7f763c4a1a0ba6fa4222ab1e15"
+          "sha256": "8b6b48bff4ffba5754469ac9d478ab363aaf372fb9d8d445e5b1b406dee8fe9c"
         },
         {
           "rel_path": "Binaries/Win64/ue4ss/Mods/UnsafeSafes/Scripts/main.lua",
-          "sha256": "09415154f5f86c761410db76cbe14b3c0c05c1f922e99f896eca0d0b2519a594"
+          "sha256": "af40ec3f5558d1bda287b7e804d622e001fb61aa9d871f023b3e28d5a3655bc8"
         },
         {
           "rel_path": "Binaries/Win64/ue4ss/Mods/UnsafeSafes/Scripts/points.lua",
@@ -228,7 +228,7 @@
         },
         {
           "rel_path": "Binaries/Win64/ue4ss/Mods/UnsafeSafes/Scripts/points_extra.lua",
-          "sha256": "6dcc3b3b4ce3b102e02860f5a3f344b47cd8d237e1804cce1dbbddeb9e35b090"
+          "sha256": "8998c0e486e5ef13ec46688d29b041bb53e4b0af6ea9120bbd23e26853035182"
         },
         {
           "rel_path": "Binaries/Win64/ue4ss/Mods/UnsafeSafes/enabled.txt",
@@ -244,7 +244,7 @@
         },
         {
           "rel_path": "Content/Paks/~mods/pakchunk966-UnsafeSafes_P.pak",
-          "sha256": "3b6da200cef0fdcf03ea47fec7223de67b4552d613d147fe6ff56490d387efe1"
+          "sha256": "5efa36836df45245fea6875f69867937ae9775357ab30736a7e3f0d4a7e4966f"
         }
       ]
     },
@@ -252,7 +252,7 @@
       "id": "armor-plates",
       "name": "Armor Plates",
       "author": "s10th24b",
-      "version": "1.1.6",
+      "version": "1.1.7",
       "enabled": true,
       "load_order": 50,
       "requires_merge": true,
@@ -260,9 +260,9 @@
         "type": "nexus",
         "game_domain": "incursionredriver",
         "mod_id": 362,
-        "file_id": 1139
+        "file_id": 1258
       },
-      "sha256": "99000309646bfeaee5e87818ef8a7a135faa4082a5c9e3cc625fb47c02876286",
+      "sha256": "2ac81033463a4befeee61fba4c1ec6ce68989225f47cd2e0c4f885bf9a0ef323",
       "install_rules": [
         {
           "from": ".",
@@ -282,15 +282,15 @@
         },
         {
           "rel_path": "Binaries/Win64/ue4ss/Mods/ArmorPlates/Scripts/logic.lua",
-          "sha256": "092a798814e5db5d21cc227747ba2abe934004cc1c5e32ceb4cb3887e08fe493"
+          "sha256": "735c2edd9a7e93e3c473ef63a71793dd8f9fba2bed6cbe762fca0687a47cf654"
         },
         {
           "rel_path": "Binaries/Win64/ue4ss/Mods/ArmorPlates/Scripts/main.lua",
-          "sha256": "5ccb6e44dfada151d6b82bcead90598e0b2dff1c777427f28376d17b26f99ab0"
+          "sha256": "42d89466cd13f3020f865450f3f426d2f1ed15f9e923b6cd8f10899fd4cea4cc"
         },
         {
           "rel_path": "Binaries/Win64/ue4ss/Mods/ArmorPlates/Scripts/plate_data.lua",
-          "sha256": "1bd1b59f510b93a5428f47e5c49951402bc1e8e78cb264e338f206809da64437"
+          "sha256": "546a022ada68bce5e551a17b9d53291f68c9fc3e77abd41b0a8a78d4c35739a9"
         },
         {
           "rel_path": "Binaries/Win64/ue4ss/Mods/ArmorPlates/Scripts/plates_core.lua",
@@ -302,11 +302,11 @@
         },
         {
           "rel_path": "Content/Paks/~mods/ArmorPlatesInvRow_P.pak",
-          "sha256": "59bce464545e0ba16fe195ac343e107391e61a0cecc27fabe97d42ac3acaa54f"
+          "sha256": "ce264a03b871d403e289db5b0ec98d02b9c16c52a425e7c14e95c02e36e988d9"
         },
         {
           "rel_path": "Content/Paks/~mods/pakchunk967-ArmorPlates_P.pak",
-          "sha256": "95b1e32c021f8818719c7a27af6f8fa04b8c827fc2d122a18ea6e219fa06825c"
+          "sha256": "be9cf449e1693c1aad59de3aaec67fcfd82fa405867f55c0a7871806c3c6f746"
         }
       ]
     },
@@ -314,7 +314,7 @@
       "id": "swap-reload",
       "name": "Swap Reload",
       "author": "s10th24b",
-      "version": "1.0.3",
+      "version": "1.0.4",
       "enabled": true,
       "load_order": 60,
       "requires_merge": false,
@@ -322,9 +322,9 @@
         "type": "nexus",
         "game_domain": "incursionredriver",
         "mod_id": 360,
-        "file_id": 1151
+        "file_id": 1247
       },
-      "sha256": "098f581c6e17a1551c132e4556730e418f09eb2329e9a171440eb9d1110f9498",
+      "sha256": "79fb99f73f2aa3d043a1aba9dd63d1bdafd234ef8ce3aeb5e0a891dae044830e",
       "install_rules": [
         {
           "from": "SwapReload",
@@ -336,15 +336,15 @@
       "expected_files": [
         {
           "rel_path": "Binaries/Win64/ue4ss/Mods/SwapReload/LICENSE_s10th.txt",
-          "sha256": "da5381ffa13fd736ccde4186d15204b1da6b9f12c35993a0a109ff36cd1e7fe4"
+          "sha256": "99391a6da1e13f41e89d5f78704a6c1a449fbd4e6d0cd9646f36921f2a60a3bb"
         },
         {
           "rel_path": "Binaries/Win64/ue4ss/Mods/SwapReload/README.md",
-          "sha256": "a2abbfdc2ea43427531f957e9f7d4a922208b4b39dd3fb6ff2a1599db2334b85"
+          "sha256": "5ed6b63f4ade4f3f8bf4eb7a59b5f7ec35d16db949f9f4234badd4f072ba19bc"
         },
         {
           "rel_path": "Binaries/Win64/ue4ss/Mods/SwapReload/Scripts/main.lua",
-          "sha256": "c218131d6bba6df5c7802fd8069780f0a307c87f1a8807a090603309f011bf92"
+          "sha256": "174eda6f841a0e6d34c8fc151752382692d0cae2865b704818c72126266b5e6f"
         },
         {
           "rel_path": "Binaries/Win64/ue4ss/Mods/SwapReload/enabled.txt",
@@ -443,6 +443,10 @@
           "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
         },
         {
+          "rel_path": "Content/Paks/pakchunk973-HungerThirst_P.pak",
+          "sha256": "8a36e6a59a80e90197e6ff71e82600e4b0454633488c7fd7b6626c3e363eb0ff"
+        },
+        {
           "rel_path": "Content/Paks/~mods/pakchunk973-HungerThirst_P.pak",
           "sha256": "8a36e6a59a80e90197e6ff71e82600e4b0454633488c7fd7b6626c3e363eb0ff"
         }
@@ -471,6 +475,107 @@
         }
       ],
       "configs": [],
+      "expected_files": [
+        {
+          "rel_path": "Binaries/Win64/ue4ss/Mods/ShowMeTheKeys/CHANGELOG.md",
+          "sha256": "b58acb618f6700a405265413febfb4919a568c91bc686820d01dabac7ece4ac0"
+        },
+        {
+          "rel_path": "Binaries/Win64/ue4ss/Mods/ShowMeTheKeys/LICENSE_s10th.txt",
+          "sha256": "da5381ffa13fd736ccde4186d15204b1da6b9f12c35993a0a109ff36cd1e7fe4"
+        },
+        {
+          "rel_path": "Binaries/Win64/ue4ss/Mods/ShowMeTheKeys/README.md",
+          "sha256": "0988480b4adf12a5a9d32a4b07ae38391fcd13662a1d28dfca151823af394f8e"
+        },
+        {
+          "rel_path": "Binaries/Win64/ue4ss/Mods/ShowMeTheKeys/Scripts/main.lua",
+          "sha256": "c7b642b00acaefe804b6880732e89f843f7cc7d98e444603f00ac2a1dfef65be"
+        },
+        {
+          "rel_path": "Binaries/Win64/ue4ss/Mods/ShowMeTheKeys/enabled.txt",
+          "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        {
+          "rel_path": "Binaries/Win64/ue4ss/Mods/ShowMeTheKeys/icons/smtk_door.png",
+          "sha256": "e706d2f212baa9d9bc6ff747a155b24c2de6951213764124812c196ed2ab0342"
+        },
+        {
+          "rel_path": "Binaries/Win64/ue4ss/Mods/ShowMeTheKeys/icons/smtk_keycard.png",
+          "sha256": "09191464101632069ba908511a7d28a2aae0618e7a557ce6a3f47a72fd0811cb"
+        },
+        {
+          "rel_path": "Binaries/Win64/ue4ss/Mods/ShowMeTheKeys/icons/smtk_safe_area.png",
+          "sha256": "457116ad314fde2240f943975e6ed09fabd084db7b38c4639e372445904f5fd8"
+        },
+        {
+          "rel_path": "Binaries/Win64/ue4ss/Mods/ShowMeTheKeys/icons/smtk_safe_hidden.png",
+          "sha256": "463c9bfdf6b839d6e3aede84f80aaa550feec91b1aa77ed93fc9673181f3ba22"
+        },
+        {
+          "rel_path": "Binaries/Win64/ue4ss/Mods/ShowMeTheKeys/icons/smtk_safe_large.png",
+          "sha256": "e55f7769dff6f86e0182b16617d17189dafe3cac6187539e80c68978d921c642"
+        },
+        {
+          "rel_path": "Binaries/Win64/ue4ss/Mods/ShowMeTheKeys/icons/smtk_safe_small.png",
+          "sha256": "c67905d377829145e4e0c49a8e6c1a4be337f919faf8b990b901d6dce32db9c6"
+        }
+      ],
+      "ue4ss_requirement": ">=3.0.0"
+    },
+    {
+      "id": "arms-race",
+      "name": "Arms Race",
+      "author": "s10th24b",
+      "version": "1.0",
+      "enabled": true,
+      "load_order": 90,
+      "requires_merge": false,
+      "source": {
+        "type": "nexus",
+        "game_domain": "incursionredriver",
+        "mod_id": 473,
+        "file_id": 1267
+      },
+      "sha256": "1fdaf2c0c17efeeb40ecd4da40abc078d8d6c6896306aa8d4022edd69c20ccf6",
+      "install_rules": [
+        {
+          "from": ".",
+          "to": "paks_mods"
+        },
+        {
+          "from": "ArmsRace",
+          "to": "ue4ss_mods",
+          "enable_in_mods_txt": true
+        }
+      ],
+      "configs": [],
+      "expected_files": [
+        {
+          "rel_path": "Binaries/Win64/ue4ss/Mods/ArmsRace/LICENSE_s10th.txt",
+          "sha256": "99391a6da1e13f41e89d5f78704a6c1a449fbd4e6d0cd9646f36921f2a60a3bb"
+        },
+        {
+          "rel_path": "Binaries/Win64/ue4ss/Mods/ArmsRace/README.md",
+          "sha256": "d50798702055b04b691bcfdcd281b45636c8dc6bdf2bda5e682c130e4bb903f3"
+        },
+        {
+          "rel_path": "Binaries/Win64/ue4ss/Mods/ArmsRace/Scripts/assets.lua",
+          "sha256": "7607a0afc0fd830594ce938badfd29e5bfd0f3c90f488979995a38d0c4172e81"
+        },
+        {
+          "rel_path": "Binaries/Win64/ue4ss/Mods/ArmsRace/Scripts/main.lua",
+          "sha256": "19fcb2d75c2b36eb4bedd9edcfc8a0ccc2349467fce073b956574ede2a9667c3"
+        },
+        {
+          "rel_path": "Binaries/Win64/ue4ss/Mods/ArmsRace/enabled.txt",
+          "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        {
+          "rel_path": "Content/Paks/~mods/pakchunk946-ArmsRace_P.pak",
+          "sha256": "ebcde691b1a5fc0d06ee3de7c570b425568af004c15c60caecdd370fad2f591c"
+        }
+      ],
       "ue4ss_requirement": ">=3.0.0"
     }
   ]
