@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "pack_name": "Red River Squad Pack",
-  "pack_version": "1.3.1",
+  "pack_version": "1.4.0",
   "tested_steam_build_id": "27091646",
   "ue4ss": {
     "version": "4.0.0",
@@ -42,7 +42,7 @@
       "configs": [],
       "expected_files": [
         {
-          "rel_path": "Content/Paks/~mods/pakchunk958-SecureContainer_P.pak",
+          "rel_path": "Content/Paks/pakchunk958-SecureContainer_P.pak",
           "sha256": "05e24474ff0895c85fb0ce0246d5a518602bc54ef8abe14c8762f06052e5e6d5"
         }
       ]
@@ -173,7 +173,7 @@
           "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
         },
         {
-          "rel_path": "Content/Paks/~mods/pakchunk964-SafehouseOverhaul_P.pak",
+          "rel_path": "Content/Paks/pakchunk964-SafehouseOverhaul_P.pak",
           "sha256": "99a3442bfdd10baf7e4b363afb191febdd66f0b6191717852428f5880a5139b5"
         }
       ]
@@ -243,7 +243,7 @@
           "sha256": "463c9bfdf6b839d6e3aede84f80aaa550feec91b1aa77ed93fc9673181f3ba22"
         },
         {
-          "rel_path": "Content/Paks/~mods/pakchunk966-UnsafeSafes_P.pak",
+          "rel_path": "Content/Paks/pakchunk966-UnsafeSafes_P.pak",
           "sha256": "5efa36836df45245fea6875f69867937ae9775357ab30736a7e3f0d4a7e4966f"
         }
       ]
@@ -301,11 +301,11 @@
           "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
         },
         {
-          "rel_path": "Content/Paks/~mods/ArmorPlatesInvRow_P.pak",
+          "rel_path": "Content/Paks/ArmorPlatesInvRow_P.pak",
           "sha256": "ce264a03b871d403e289db5b0ec98d02b9c16c52a425e7c14e95c02e36e988d9"
         },
         {
-          "rel_path": "Content/Paks/~mods/pakchunk967-ArmorPlates_P.pak",
+          "rel_path": "Content/Paks/pakchunk967-ArmorPlates_P.pak",
           "sha256": "be9cf449e1693c1aad59de3aaec67fcfd82fa405867f55c0a7871806c3c6f746"
         }
       ]
@@ -445,10 +445,6 @@
         {
           "rel_path": "Content/Paks/pakchunk973-HungerThirst_P.pak",
           "sha256": "8a36e6a59a80e90197e6ff71e82600e4b0454633488c7fd7b6626c3e363eb0ff"
-        },
-        {
-          "rel_path": "Content/Paks/~mods/pakchunk973-HungerThirst_P.pak",
-          "sha256": "8a36e6a59a80e90197e6ff71e82600e4b0454633488c7fd7b6626c3e363eb0ff"
         }
       ]
     },
@@ -572,11 +568,69 @@
           "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
         },
         {
-          "rel_path": "Content/Paks/~mods/pakchunk946-ArmsRace_P.pak",
+          "rel_path": "Content/Paks/pakchunk946-ArmsRace_P.pak",
           "sha256": "ebcde691b1a5fc0d06ee3de7c570b425568af004c15c60caecdd370fad2f591c"
         }
       ],
       "ue4ss_requirement": ">=3.0.0"
+    },
+    {
+      "id": "steel-and-kevlar",
+      "name": "Steel and Kevlar",
+      "author": "s10th24b",
+      "version": "1.0.3",
+      "enabled": true,
+      "load_order": 100,
+      "requires_merge": false,
+      "source": {
+        "type": "nexus",
+        "game_domain": "incursionredriver",
+        "mod_id": 437,
+        "file_id": 1256
+      },
+      "sha256": "c5d39dbd6099fdaa16afe977451e754fa6208638cef87d3764b9d9ea7050d423",
+      "install_rules": [
+        {
+          "from": ".",
+          "to": "paks_mods"
+        }
+      ],
+      "configs": [],
+      "expected_files": [
+        {
+          "rel_path": "Content/Paks/pakchunk968-SteelKevlar_P.pak",
+          "sha256": "46ec5450c570fa0403e04c201578c8b48a8d3b379f55d560c1cb0434f7b51b4e"
+        }
+      ]
+    },
+    {
+      "id": "blood-and-bone",
+      "name": "Blood and Bone",
+      "author": "s10th24b",
+      "version": "1.0",
+      "enabled": true,
+      "load_order": 110,
+      "requires_merge": false,
+      "source": {
+        "type": "nexus",
+        "game_domain": "incursionredriver",
+        "mod_id": 472,
+        "file_id": 1249
+      },
+      "sha256": "44558180cbbea321a9e700a791957f7120f6b3e2076d02ea698e34af72da3a5a",
+      "install_rules": [
+        {
+          "from": ".",
+          "to": "paks_mods"
+        }
+      ],
+      "configs": [],
+      "expected_files": [
+        {
+          "rel_path": "Content/Paks/pakchunk970-BloodAndBone_P.pak",
+          "sha256": "c08184905cefb729a4e09a3bda4f3de92164372fa1e1c884195f620713768137"
+        }
+      ]
     }
   ]
 }
