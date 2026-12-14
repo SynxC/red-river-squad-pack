@@ -25,3 +25,5 @@ Squad Pack manifest for [Red River Sync](https://github.com/SynxC/red-river-sync
 | Hunger and Thirst | s10th24b | 1.4 | [#342](https://www.nexusmods.com/incursionredriver/mods/342) |
 | Show Me The Keys | s10th24b | 1.6.9 | [#248](https://www.nexusmods.com/incursionredriver/mods/248) |
 | Arms Race | s10th24b | 1.0 | [#473](https://www.nexusmods.com/incursionredriver/mods/473) |
+| Steel & Kevlar| s10th24b | 1.0.3 | [#437](https://www.nexusmods.com/incursionredriver/mods/437) |
+| Blood & Bone | s10th24b | 1.0 | [#472](https://www.nexusmods.com/incursionredriver/mods/472) |
