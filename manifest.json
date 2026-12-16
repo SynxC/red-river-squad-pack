@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "pack_name": "Red River Squad Pack",
-  "pack_version": "1.4.0",
+  "pack_version": "1.4.1",
   "tested_steam_build_id": "27091646",
   "ue4ss": {
     "version": "4.0.0",
@@ -629,6 +629,35 @@
         {
           "rel_path": "Content/Paks/pakchunk970-BloodAndBone_P.pak",
           "sha256": "c08184905cefb729a4e09a3bda4f3de92164372fa1e1c884195f620713768137"
+        }
+      ]
+    },
+    {
+      "id": "steel-and-kevlar-armor-compat",
+      "name": "Steel and Kevlar Armor Compatibility",
+      "author": "s10th24b",
+      "version": "1.0.3",
+      "enabled": true,
+      "load_order": 120,
+      "requires_merge": false,
+      "source": {
+        "type": "nexus",
+        "game_domain": "incursionredriver",
+        "mod_id": 437,
+        "file_id": 1257
+      },
+      "sha256": "46a2a5a2546ac1f391375b81fafb68a0a0997a05ad09164cc1b82be1390746cc",
+      "install_rules": [
+        {
+          "from": ".",
+          "to": "paks_mods"
+        }
+      ],
+      "configs": [],
+      "expected_files": [
+        {
+          "rel_path": "Content/Paks/pakchunk980-SteelKevlarAPCompat_P.pak",
+          "sha256": "6a39a96e59dc65557a024a68ad93e3f32b78d07272b9068441feb15c083af8fb"
         }
       ]
     }
