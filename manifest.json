@@ -460,20 +460,20 @@
       "id": "show-me-the-keys",
       "name": "Show Me The Keys",
       "author": "s10th24b",
-      "version": "1.6.9",
+      "version": "1.6.10",
       "enabled": true,
-      "load_order": 70,
+      "load_order": 130,
       "requires_merge": false,
       "source": {
         "type": "nexus",
         "game_domain": "incursionredriver",
         "mod_id": 248,
-        "file_id": 933
+        "file_id": 1364
       },
-      "sha256": "09d90339e3393cc71b17123c31200b7d0abf227f0e7569d8187265983b50a580",
+      "sha256": "b532d2f26d9b6357eb8da1fe4e097f22126e7874c5b385d0fc4292b7f3d80e62",
       "install_rules": [
         {
-          "from": "ue4ss/Mods/ShowMeTheKeys",
+          "from": "ShowMeTheKeys",
           "to": "ue4ss_mods",
           "enable_in_mods_txt": true
         }
@@ -482,19 +482,19 @@
       "expected_files": [
         {
           "rel_path": "Binaries/Win64/ue4ss/Mods/ShowMeTheKeys/CHANGELOG.md",
-          "sha256": "b58acb618f6700a405265413febfb4919a568c91bc686820d01dabac7ece4ac0"
+          "sha256": "3aea2a6084c971921886f96018e9d97d870bca9d5793e4c6a402d8498deed158"
         },
         {
           "rel_path": "Binaries/Win64/ue4ss/Mods/ShowMeTheKeys/LICENSE_s10th.txt",
-          "sha256": "da5381ffa13fd736ccde4186d15204b1da6b9f12c35993a0a109ff36cd1e7fe4"
+          "sha256": "99391a6da1e13f41e89d5f78704a6c1a449fbd4e6d0cd9646f36921f2a60a3bb"
         },
         {
           "rel_path": "Binaries/Win64/ue4ss/Mods/ShowMeTheKeys/README.md",
-          "sha256": "0988480b4adf12a5a9d32a4b07ae38391fcd13662a1d28dfca151823af394f8e"
+          "sha256": "9bf0c00ce2a45e8c34c700bbda42fac12b41c49522c1003a44f224a412e6caab"
         },
         {
           "rel_path": "Binaries/Win64/ue4ss/Mods/ShowMeTheKeys/Scripts/main.lua",
-          "sha256": "c7b642b00acaefe804b6880732e89f843f7cc7d98e444603f00ac2a1dfef65be"
+          "sha256": "7e36c553f5e064aa1438f87ce01e61793809589f70f5c4d940236ef191653842"
         },
         {
           "rel_path": "Binaries/Win64/ue4ss/Mods/ShowMeTheKeys/enabled.txt",
@@ -684,77 +684,6 @@
           "sha256": "5af408bafcf2550d768a46cfe888455c407d48f03cbec998ddf77a671f118210"
         }
       ]
-    },
-    {
-      "id": "show-me-the-keys-1-4-updated",
-      "name": "Show Me The Keys",
-      "author": "s10th24b",
-      "version": "1.6.10",
-      "enabled": true,
-      "load_order": 130,
-      "requires_merge": false,
-      "source": {
-        "type": "nexus",
-        "game_domain": "incursionredriver",
-        "mod_id": 248,
-        "file_id": 1364
-      },
-      "sha256": "b532d2f26d9b6357eb8da1fe4e097f22126e7874c5b385d0fc4292b7f3d80e62",
-      "install_rules": [
-        {
-          "from": "ShowMeTheKeys",
-          "to": "ue4ss_mods",
-          "enable_in_mods_txt": true
-        }
-      ],
-      "configs": [],
-      "expected_files": [
-        {
-          "rel_path": "Binaries/Win64/ue4ss/Mods/ShowMeTheKeys/CHANGELOG.md",
-          "sha256": "3aea2a6084c971921886f96018e9d97d870bca9d5793e4c6a402d8498deed158"
-        },
-        {
-          "rel_path": "Binaries/Win64/ue4ss/Mods/ShowMeTheKeys/LICENSE_s10th.txt",
-          "sha256": "99391a6da1e13f41e89d5f78704a6c1a449fbd4e6d0cd9646f36921f2a60a3bb"
-        },
-        {
-          "rel_path": "Binaries/Win64/ue4ss/Mods/ShowMeTheKeys/README.md",
-          "sha256": "9bf0c00ce2a45e8c34c700bbda42fac12b41c49522c1003a44f224a412e6caab"
-        },
-        {
-          "rel_path": "Binaries/Win64/ue4ss/Mods/ShowMeTheKeys/Scripts/main.lua",
-          "sha256": "7e36c553f5e064aa1438f87ce01e61793809589f70f5c4d940236ef191653842"
-        },
-        {
-          "rel_path": "Binaries/Win64/ue4ss/Mods/ShowMeTheKeys/enabled.txt",
-          "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
-        },
-        {
-          "rel_path": "Binaries/Win64/ue4ss/Mods/ShowMeTheKeys/icons/smtk_door.png",
-          "sha256": "e706d2f212baa9d9bc6ff747a155b24c2de6951213764124812c196ed2ab0342"
-        },
-        {
-          "rel_path": "Binaries/Win64/ue4ss/Mods/ShowMeTheKeys/icons/smtk_keycard.png",
-          "sha256": "09191464101632069ba908511a7d28a2aae0618e7a557ce6a3f47a72fd0811cb"
-        },
-        {
-          "rel_path": "Binaries/Win64/ue4ss/Mods/ShowMeTheKeys/icons/smtk_safe_area.png",
-          "sha256": "457116ad314fde2240f943975e6ed09fabd084db7b38c4639e372445904f5fd8"
-        },
-        {
-          "rel_path": "Binaries/Win64/ue4ss/Mods/ShowMeTheKeys/icons/smtk_safe_hidden.png",
-          "sha256": "463c9bfdf6b839d6e3aede84f80aaa550feec91b1aa77ed93fc9673181f3ba22"
-        },
-        {
-          "rel_path": "Binaries/Win64/ue4ss/Mods/ShowMeTheKeys/icons/smtk_safe_large.png",
-          "sha256": "e55f7769dff6f86e0182b16617d17189dafe3cac6187539e80c68978d921c642"
-        },
-        {
-          "rel_path": "Binaries/Win64/ue4ss/Mods/ShowMeTheKeys/icons/smtk_safe_small.png",
-          "sha256": "c67905d377829145e4e0c49a8e6c1a4be337f919faf8b990b901d6dce32db9c6"
-        }
-      ],
-      "ue4ss_requirement": ">=3.0.0"
     }
   ]
 }
