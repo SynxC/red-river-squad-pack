@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "pack_name": "Red River Squad Pack",
-  "pack_version": "1.5.0",
+  "pack_version": "1.5.1",
   "tested_steam_build_id": "27518375",
   "ue4ss": {
     "version": "4.0.0",
